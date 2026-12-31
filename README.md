@@ -1,6 +1,7 @@
 # DogeHax
 
 A based Minecraft 1.12 utility client with modern functionality.
+<img width="1279" height="701" alt="image" src="https://github.com/user-attachments/assets/caf4a453-85b4-4fa7-972c-cadbdddc4b53" />
 
 ### What it Is
 
