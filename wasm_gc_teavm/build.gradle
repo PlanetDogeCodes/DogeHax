@@ -1,0 +1,59 @@
+import org.teavm.gradle.api.OptimizationLevel
+import org.teavm.gradle.api.WasmDebugInfoLocation
+import org.teavm.gradle.api.WasmDebugInfoLevel
+
+plugins {
+    id "java"
+    id "org.teavm" version "0.12.0-EAGLER-R2"
+}
+
+sourceSets {
+    main {
+        java {
+            srcDirs(
+                "../src/main/java",
+                "../src/game/java",
+                "../src/protocol-game/java",
+                "../src/wasm-gc-teavm/java"
+            )
+        }
+    }
+}
+
+repositories {
+    // the TeaVM fork ships with the source so the build does not depend on its server
+    maven {
+        url = uri(file("maven"))
+    }
+    mavenLocal()
+    maven {
+        url = uri("https://eaglercraft-teavm-fork.github.io/maven/")
+    }
+    mavenCentral()
+}
+
+dependencies {
+    compileOnly "org.teavm:teavm-core:0.12.0-EAGLER-R2"
+}
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_17
+    targetCompatibility = JavaVersion.VERSION_17
+}
+
+teavm.wasmGC {
+    compileJava.options.encoding = "UTF-8"
+    targetFileName = "../classes.wasm"
+    optimization = OptimizationLevel.BALANCED
+    outOfProcess = false
+    fastGlobalAnalysis = false
+    processMemory = 512
+    mainClass = "net.lax1dude.eaglercraft.internal.wasm_gc_teavm.MainClass"
+    outputDir = file("javascript")
+    properties = [ "java.util.TimeZone.autodetect": "true" ]
+    debugInformation = true
+    debugInfoLocation = WasmDebugInfoLocation.EXTERNAL
+    debugInfoLevel = WasmDebugInfoLevel.DEOBFUSCATION
+    minDirectBuffersSize = 32
+    maxDirectBuffersSize = 512
+}

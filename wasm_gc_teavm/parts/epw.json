@@ -1,0 +1,110 @@
+{
+ "fileLength": 17160138,
+ "fileCRC32": 2362588049,
+ "versionMajor": 1,
+ "versionMinor": 1,
+ "clientVersionInt": 0,
+ "clientPackageName": "net.lax1dude.eaglercraft.v1_8.client",
+ "clientOriginName": "Eaglercraft",
+ "clientOriginVersion": "u0",
+ "clientOriginVendor": "PeytonPlayz585",
+ "clientForkName": "DogeHax",
+ "clientForkVersion": "v2.1.1",
+ "clientForkVendor": "DogeHax",
+ "metadataSegment": "",
+ "creationTime": 1798497329728,
+ "numEPKs": 2,
+ "splashImageData": [
+  460,
+  155892
+ ],
+ "splashImageMIME": [
+  156352,
+  9
+ ],
+ "pressAnyKeyImageData": [
+  156361,
+  1104
+ ],
+ "pressAnyKeyImageMIME": [
+  156352,
+  9
+ ],
+ "crashImageData": [
+  157465,
+  3916
+ ],
+ "crashImageMIME": [
+  156352,
+  9
+ ],
+ "faviconImageData": [
+  161381,
+  1258
+ ],
+ "faviconImageMIME": [
+  156352,
+  9
+ ],
+ "loaderJSData": [
+  162639,
+  10189
+ ],
+ "loaderWASMData": [
+  172828,
+  30167
+ ],
+ "JSPIUnavailableData": [
+  202995,
+  236796,
+  326416,
+  0
+ ],
+ "eagruntimeJSData": [
+  439791,
+  28696,
+  105814,
+  0
+ ],
+ "classesWASMData": [
+  468487,
+  1936244,
+  8330677,
+  0
+ ],
+ "classesDeobfTEADBGData": [
+  2404731,
+  644172,
+  1604559,
+  0
+ ],
+ "classesDeobfWASMData": [
+  3048903,
+  15604,
+  37416,
+  0
+ ],
+ "headerEnd": 340,
+ "epks": [
+  {
+   "filePath": "assets.epk",
+   "loadPath": "",
+   "data": [
+    3064517,
+    14055492,
+    20840899,
+    0
+   ]
+  },
+  {
+   "filePath": "lang",
+   "loadPath": "assets/minecraft/lang",
+   "data": [
+    17120034,
+    40104,
+    202753,
+    0
+   ]
+  }
+ ]
+}
