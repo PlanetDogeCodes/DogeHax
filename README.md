@@ -4,6 +4,12 @@ A based Minecraft 1.12 utility client with modern 26.x functionality.
 
 <img width="1279" height="701" alt="image" src="https://github.com/user-attachments/assets/caf4a453-85b4-4fa7-972c-cadbdddc4b53" />
 
+### Disclaimer
+
+DogeHax is not affiliated with, endorsed by, or sponsored by Mojang Studios, Microsoft, or the creators of Eaglercraft. "Minecraft" and related assets is/are a trademark of Mojang Studios. All trademarks and registered trademarks are the property of their respective owners. This project does not knowingly modify, distribute, or endorse the use of any copyrighted material in any way that is considered illegal or disallowed.
+
+This software is provided "as is", without warranty of any kind. Most servers don't allow clients like this one so you're responsible for where you use it.
+
 ### What it Is
 
 DogeHax is a utility client with 130+ configurable modules. Settings, keybinds and your friends list save themselves in your browser, so nothing is lost between sessions.
@@ -50,12 +56,6 @@ Compiles the wasm, minifies the JS, packs everything into one EPW and writes the
 - DogeHax created and maintained by [PlanetDoge](https://github.com/PlanetDogeCodes)
 - ClickGUI by 0129qw in his own project, Toro
 - GLM 5.4 for generating most of this README
-
-### Disclaimer
-
-DogeHax is not affiliated with, endorsed by, or sponsored by Mojang Studios, Microsoft, or the creators of Eaglercraft. "Minecraft" and related assets is/are a trademark of Mojang Studios. All trademarks and registered trademarks are the property of their respective owners.
-
-This software is provided "as is", without warranty of any kind. Most servers don't allow clients like this one so you're responsible for where you use it.
 
 ### Feedback
 
